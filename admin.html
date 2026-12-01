@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05070c">
+  <title>网站后台 — LINGUA MUNDI</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="site">
+    <header class="nav" id="nav">
+      <nav class="nav__inner">
+        <a class="brand" href="index.html"><span class="brand__name">LINGUA<span class="brand__dot">.</span>MUNDI</span></a>
+        <div class="nav__actions"><a class="btn nav__cta" href="index.html">查看网站</a></div>
+      </nav>
+    </header>
+
+    <main class="admin">
+      <div class="admin__head">
+        <div>
+          <h1>网站后台</h1>
+          <p class="admin__hint">改文字不用碰代码。登录后直接编辑，保存会写入 GitHub 的 content.json，网站约一分钟后自动更新。</p>
+        </div>
+      </div>
+
+      <section class="card login" id="login-card">
+        <p class="eyebrow">GITHUB CONNECTION</p>
+        <div class="field"><label for="a-owner">GitHub 用户名</label><input id="a-owner" value="chamsaldinjoy-crypto" autocomplete="off"></div>
+        <div class="field"><label for="a-repo">仓库名</label><input id="a-repo" value="lingua-mundi" autocomplete="off"></div>
+        <div class="field"><label for="a-branch">分支</label><input id="a-branch" value="main" autocomplete="off"></div>
+        <div class="field"><label for="a-token">GitHub 令牌（只保存在这台浏览器）</label><input id="a-token" type="password" placeholder="ghp_..." autocomplete="off"></div>
+        <div class="login__actions">
+          <button class="btn" id="connect-btn" type="button">连接并读取内容</button>
+          <span class="status" id="login-status"></span>
+        </div>
+      </section>
+
+      <section id="app" hidden>
+        <div class="tabs" role="tablist">
+          <button type="button" class="active" data-tab="content" role="tab" aria-selected="true">网站内容</button>
+          <button type="button" data-tab="inbox" role="tab" aria-selected="false">参与记录</button>
+        </div>
+
+        <div class="pane" id="pane-content" role="tabpanel">
+          <div class="toolbar" style="margin-bottom:26px">
+            <button class="btn btn--small" id="save-btn" type="button">保存并发布</button>
+            <span class="status" id="save-status"></span>
+          </div>
+          <div id="fields"></div>
+        </div>
+
+        <div class="pane" id="pane-inbox" role="tabpanel" hidden>
+          <p class="admin__hint" style="margin-bottom:26px">参与表单的邮件会直接发到 <strong>2703517782@qq.com</strong>。这里是你手动归档的本地记录，只保存在当前浏览器，不会公开。</p>
+          <form class="note-form" id="note-form">
+            <input id="n-name" placeholder="姓名 / Name" required>
+            <input id="n-email" placeholder="邮箱 / Email">
+            <textarea id="n-note" placeholder="备注 / 他说了什么"></textarea>
+            <button class="btn btn--small" type="submit">添加一条记录</button>
+          </form>
+          <div id="notes"></div>
+          <button class="btn btn--ghost btn--small" id="export-btn" type="button" style="margin-top:24px">导出记录 JSON</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>

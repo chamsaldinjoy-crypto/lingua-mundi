@@ -1,0 +1,327 @@
+{
+  "meta.title": {
+    "en": "LINGUA MUNDI — One World. Every Voice. No Borders.",
+    "zh": "LINGUA MUNDI — 同一个世界，每一种声音，无关边界。"
+  },
+  "meta.description": {
+    "en": "A global language exchange movement. Chinese speakers teach the world, and the world teaches Chinese speakers. No language, race or skin color divides us.",
+    "zh": "一场面向全世界的语言交换运动。中国人教世界，世界教中国人。不分语言、种族与肤色。"
+  },
+  "brand.sub": {
+    "en": "GLOBAL LANGUAGE EXCHANGE",
+    "zh": "世界语言交换计划"
+  },
+  "nav.manifesto": {
+    "en": "Manifesto",
+    "zh": "我们的主张"
+  },
+  "nav.exchange": {
+    "en": "The Exchange",
+    "zh": "双向交换"
+  },
+  "nav.how": {
+    "en": "How it works",
+    "zh": "如何参与"
+  },
+  "nav.join": {
+    "en": "Join us",
+    "zh": "加入我们"
+  },
+  "hero.kicker": {
+    "en": "AN OPEN INVITATION TO EVERY HUMAN BEING",
+    "zh": "一封献给世界上每一个人的公开邀请"
+  },
+  "hero.title": {
+    "en": "ONE WORLD.\nEVERY VOICE.\nNO BORDERS.",
+    "zh": "同一个世界。\n每一种声音。\n无关边界。"
+  },
+  "hero.subtitle": {
+    "en": "No language. No race. No skin color. If you have a voice, you belong here. Teach what you know, learn what you don't — the whole world is your classroom.",
+    "zh": "不分语言，不分种族，不分肤色。只要你有声音，你就属于这里。教你会的，学你不会的——整个世界都是你的课堂。"
+  },
+  "hero.ctaPrimary": {
+    "en": "Join the movement",
+    "zh": "加入这场运动"
+  },
+  "hero.ctaSecondary": {
+    "en": "See how it works",
+    "zh": "了解如何运作"
+  },
+  "hero.scroll": {
+    "en": "SCROLL TO EXPLORE",
+    "zh": "向下探索"
+  },
+  "marquee.label": {
+    "en": "EVERY HELLO MATTERS",
+    "zh": "每一声你好，都算数"
+  },
+  "manifesto.kicker": {
+    "en": "01 / OUR MANIFESTO",
+    "zh": "01 / 我们的主张"
+  },
+  "manifesto.title": {
+    "en": "LANGUAGE SHOULD\nBRIDGE US,\nNOT DIVIDE US.",
+    "zh": "语言应该\n连接我们，\n而不是分割我们。"
+  },
+  "manifesto.body": {
+    "en": "We started with one simple belief: the ability to speak another language should never be a privilege, and no accent should ever be a reason to be left out. This project is not a school, not an app, and not a competition. It is a meeting place.",
+    "zh": "我们的出发点很简单：会说另一种语言，不该是一种特权；任何一种口音，都不该成为被排斥的理由。这个项目不是学校，不是软件，也不是比赛。它是一处相遇的地方。"
+  },
+  "manifesto.p1.title": {
+    "en": "Every accent is equal",
+    "zh": "每一种口音都平等"
+  },
+  "manifesto.p1.body": {
+    "en": "Your mother tongue carries a whole way of seeing the world. It is not a hierarchy — it is a gift you already hold.",
+    "zh": "你的母语带着一整套看待世界的方式。它没有高低之分，它是你已经拥有的礼物。"
+  },
+  "manifesto.p2.title": {
+    "en": "No color, no race, no border",
+    "zh": "无关肤色、种族与国界"
+  },
+  "manifesto.p2.body": {
+    "en": "We pair people by curiosity, not by passport. Who you are is exactly what makes the exchange worth having.",
+    "zh": "我们按好奇心配对，而不是按护照。你是谁，正是这段交流值得发生的原因。"
+  },
+  "manifesto.p3.title": {
+    "en": "Everyone teaches, everyone learns",
+    "zh": "人人皆师，人人皆学"
+  },
+  "manifesto.p3.body": {
+    "en": "You do not need to be fluent to begin. You only need to show up, say hello, and stay curious.",
+    "zh": "你不需要流利才能开始。你只需要出现，说声你好，并保持好奇。"
+  },
+  "exchange.kicker": {
+    "en": "02 / THE EXCHANGE",
+    "zh": "02 / 双向交换"
+  },
+  "exchange.title": {
+    "en": "TWO DIRECTIONS.\nONE CONVERSATION.",
+    "zh": "两个方向，\n一场对话。"
+  },
+  "exchange.leftTag": {
+    "en": "FOR THE WORLD",
+    "zh": "献给世界"
+  },
+  "exchange.leftTitle": {
+    "en": "Learn Chinese",
+    "zh": "学习中文"
+  },
+  "exchange.leftBody": {
+    "en": "Meet Mandarin through real people, not just apps. Discover the stories, humor and humanity behind the characters.",
+    "zh": "通过真实的人，而不只是软件，去认识中文。发现汉字背后的故事、幽默与温度。"
+  },
+  "exchange.rightTag": {
+    "en": "FOR CHINA",
+    "zh": "献给中国"
+  },
+  "exchange.rightTitle": {
+    "en": "Learn the world",
+    "zh": "学习世界"
+  },
+  "exchange.rightBody": {
+    "en": "English, Spanish, French, Arabic, Japanese — every voice on Earth. Practice with natives who are learning Chinese too.",
+    "zh": "英语、西班牙语、法语、阿拉伯语、日语——世界上的每一种声音。和同样在学中文的母语者一起练习。"
+  },
+  "exchange.center": {
+    "en": "NOT A TRANSACTION. A MUTUAL EXCHANGE.",
+    "zh": "不是交易，而是彼此交换。"
+  },
+  "how.kicker": {
+    "en": "03 / HOW IT WORKS",
+    "zh": "03 / 如何运作"
+  },
+  "how.title": {
+    "en": "THREE STEPS\nTO A CONVERSATION.",
+    "zh": "三步，\n开启一场对话。"
+  },
+  "how.s1.title": {
+    "en": "Tell us your languages",
+    "zh": "告诉我们你的语言"
+  },
+  "how.s1.body": {
+    "en": "What you speak, what you are learning, and where in the world you are.",
+    "zh": "你会说什么，正在学什么，以及你身在世界的哪个角落。"
+  },
+  "how.s2.title": {
+    "en": "We find your match",
+    "zh": "我们为你找到搭档"
+  },
+  "how.s2.body": {
+    "en": "A real person whose native language is what you want to learn — and who wants to learn yours.",
+    "zh": "一个真实的人：他的母语正是你想学的，而他也想学你的母语。"
+  },
+  "how.s3.title": {
+    "en": "Start talking",
+    "zh": "开始对话"
+  },
+  "how.s3.body": {
+    "en": "Thirty minutes each. Half in Chinese, half in your partner's language. That is the whole rule.",
+    "zh": "每人三十分钟，一半说中文，一半说搭档的语言。规则就这么简单。"
+  },
+  "how.note": {
+    "en": "No fees. No perfect accent required. No one is too far away.",
+    "zh": "不收费，不需要完美口音，也没有谁太遥远。"
+  },
+  "numbers.n1.value": {
+    "en": "1",
+    "zh": "1"
+  },
+  "numbers.n1.label": {
+    "en": "PLANET",
+    "zh": "个地球"
+  },
+  "numbers.n2.value": {
+    "en": "7,000+",
+    "zh": "7000+"
+  },
+  "numbers.n2.label": {
+    "en": "LANGUAGES",
+    "zh": "种语言"
+  },
+  "numbers.n3.value": {
+    "en": "0",
+    "zh": "0"
+  },
+  "numbers.n3.label": {
+    "en": "BORDERS",
+    "zh": "条边界"
+  },
+  "numbers.n4.value": {
+    "en": "∞",
+    "zh": "∞"
+  },
+  "numbers.n4.label": {
+    "en": "CONVERSATIONS",
+    "zh": "场对话"
+  },
+  "invite.kicker": {
+    "en": "04 / THE INVITATION",
+    "zh": "04 / 邀请"
+  },
+  "invite.title": {
+    "en": "THE WORLD IS\nWAITING TO\nHEAR YOU.",
+    "zh": "世界正等着\n听见\n你的声音。"
+  },
+  "invite.body": {
+    "en": "This is an open invitation to every human being, in every country, in every language. All you need to do is say hello — the rest can be figured out together.",
+    "zh": "这是一封写给每一个国家、每一种语言里每一个人的公开邀请。你只需要说一声你好，其余的我们可以一起慢慢来。"
+  },
+  "invite.cta": {
+    "en": "Say hello",
+    "zh": "说声你好"
+  },
+  "contact.email": "2703517782@qq.com",
+  "contact.kicker": {
+    "en": "05 / GET IN TOUCH",
+    "zh": "05 / 联系我们"
+  },
+  "contact.title": {
+    "en": "WRITE TO US.\nANY LANGUAGE WELCOME.",
+    "zh": "给我们写信。\n任何语言都欢迎。"
+  },
+  "contact.body": {
+    "en": "Join the project, propose a partner, or just introduce yourself. Every message is read by a real person.",
+    "zh": "加入项目、推荐搭档，或者只是介绍一下你自己。每一封来信，都会有真实的人认真阅读。"
+  },
+  "contact.note": {
+    "en": "WE REPLY TO EVERY MESSAGE",
+    "zh": "每一封来信我们都会回复"
+  },
+  "contact.cta": {
+    "en": "Fill in the join form",
+    "zh": "填写参与表单"
+  },
+  "footer.tagline": {
+    "en": "One world. Every voice. No borders.",
+    "zh": "同一个世界，每一种声音，无关边界。"
+  },
+  "footer.note": {
+    "en": "An open language exchange for all of humanity.",
+    "zh": "一场属于全人类的开放语言交换。"
+  },
+  "footer.rights": {
+    "en": "ALL VOICES WELCOME",
+    "zh": "欢迎每一种声音"
+  },
+  "consult.title": {
+    "en": "JOIN THE EXCHANGE",
+    "zh": "加入语言交换"
+  },
+  "consult.subtitle": {
+    "en": "Tell us a little about yourself. A real person will read every word and get back to you.",
+    "zh": "简单介绍一下你自己。每一句话都会有真实的人阅读，并回复你。"
+  },
+  "consult.name": {
+    "en": "Your name",
+    "zh": "你的名字"
+  },
+  "consult.namePh": {
+    "en": "How should we call you?",
+    "zh": "我们该怎么称呼你？"
+  },
+  "consult.email": {
+    "en": "Your email",
+    "zh": "你的邮箱"
+  },
+  "consult.emailPh": {
+    "en": "you@example.com",
+    "zh": "you@example.com"
+  },
+  "consult.country": {
+    "en": "Where are you from?",
+    "zh": "你来自哪里？"
+  },
+  "consult.countryPh": {
+    "en": "Country or city",
+    "zh": "国家或城市"
+  },
+  "consult.speak": {
+    "en": "Languages you speak",
+    "zh": "你会说的语言"
+  },
+  "consult.speakPh": {
+    "en": "e.g. Chinese, English",
+    "zh": "例如：中文、英语"
+  },
+  "consult.learn": {
+    "en": "Languages you want to learn",
+    "zh": "你想学的语言"
+  },
+  "consult.learnPh": {
+    "en": "e.g. Spanish, Mandarin",
+    "zh": "例如：西班牙语、中文"
+  },
+  "consult.message": {
+    "en": "Anything else you'd like to share",
+    "zh": "还有什么想告诉我们的"
+  },
+  "consult.messagePh": {
+    "en": "Say hello in any language...",
+    "zh": "用任何语言说声你好……"
+  },
+  "consult.submit": {
+    "en": "Send my hello",
+    "zh": "送出我的问候"
+  },
+  "consult.back": {
+    "en": "Back to home",
+    "zh": "返回首页"
+  },
+  "consult.privacy": {
+    "en": "Your details are used only to connect you with a language partner.",
+    "zh": "你的信息只用于为你匹配语言搭档。"
+  },
+  "thankyou.title": {
+    "en": "HELLO RECEIVED.",
+    "zh": "收到你的问候了。"
+  },
+  "thankyou.body": {
+    "en": "Your voice is now part of this world. We will read your message and get in touch soon.",
+    "zh": "你的声音，已经成为这个世界的一部分。我们会认真读你的来信，并尽快联系你。"
+  },
+  "thankyou.back": {
+    "en": "Back to the beginning",
+    "zh": "回到最初的地方"
+  }
+}

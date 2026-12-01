@@ -1,0 +1,29 @@
+/* Design tokens — change the palette here and the whole site follows. */
+:root {
+  --ink-950: #05070c;
+  --ink-900: #090d15;
+  --ink-850: #0d131d;
+  --ink-800: #131b27;
+
+  --paper: #f3f0e8;
+  --paper-dim: #b9b8b0;
+  --paper-faint: #828a94;
+
+  --brass: #c9a227;
+  --brass-light: #e6c96a;
+  --brass-deep: #8d6f18;
+  --teal: #5aa9a6;
+
+  --line: rgba(243, 240, 232, 0.13);
+  --line-strong: rgba(243, 240, 232, 0.26);
+  --line-brass: rgba(201, 162, 39, 0.42);
+
+  --font-display: "Instrument Serif", "Times New Roman", serif;
+  --font-body: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-cn: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+
+  --wrap: 1240px;
+  --pad: clamp(22px, 5vw, 76px);
+  --ease: cubic-bezier(0.22, 0.7, 0.24, 1);
+  --nav-h: 88px;
+}

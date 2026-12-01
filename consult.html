@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05070c">
+  <title data-i18n="consult.title">JOIN THE EXCHANGE — LINGUA MUNDI</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="site">
+    <header class="nav" id="nav">
+      <nav class="nav__inner" aria-label="Main navigation">
+        <a class="brand" href="index.html">
+          <span class="brand__name">LINGUA<span class="brand__dot">.</span>MUNDI</span>
+          <span class="brand__sub" data-i18n="brand.sub">GLOBAL LANGUAGE EXCHANGE</span>
+        </a>
+        <div class="nav__actions">
+          <div class="lang" role="group" aria-label="Language">
+            <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
+            <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+          </div>
+          <a class="btn nav__cta" href="index.html" data-i18n="consult.back">Back to home</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page">
+      <div class="wrap">
+        <div class="page__head">
+          <p class="eyebrow" data-i18n="hero.kicker">AN OPEN INVITATION TO EVERY HUMAN BEING</p>
+          <h1 class="page__title" data-i18n="consult.title">JOIN THE EXCHANGE</h1>
+          <p class="lede" data-i18n="consult.subtitle">Tell us a little about yourself. A real person will read every word and get back to you.</p>
+        </div>
+
+        <form class="form-shell" action="https://formsubmit.co/2703517782@qq.com" method="POST">
+          <input type="hidden" name="_next" value="thankyou.html">
+          <input type="hidden" name="_subject" value="New member — Lingua Mundi">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+
+          <div class="field">
+            <label for="f-name" data-i18n="consult.name">Your name</label>
+            <input id="f-name" name="name" type="text" required autocomplete="name" data-i18n-ph="consult.namePh" placeholder="How should we call you?">
+          </div>
+          <div class="field">
+            <label for="f-email" data-i18n="consult.email">Your email</label>
+            <input id="f-email" name="email" type="email" required autocomplete="email" data-i18n-ph="consult.emailPh" placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="f-country" data-i18n="consult.country">Where are you from?</label>
+            <input id="f-country" name="country" type="text" autocomplete="country-name" data-i18n-ph="consult.countryPh" placeholder="Country or city">
+          </div>
+          <div class="field">
+            <label for="f-speak" data-i18n="consult.speak">Languages you speak</label>
+            <input id="f-speak" name="speak" type="text" data-i18n-ph="consult.speakPh" placeholder="e.g. Chinese, English">
+          </div>
+          <div class="field">
+            <label for="f-learn" data-i18n="consult.learn">Languages you want to learn</label>
+            <input id="f-learn" name="learn" type="text" data-i18n-ph="consult.learnPh" placeholder="e.g. Spanish, Mandarin">
+          </div>
+          <div class="field">
+            <label for="f-message" data-i18n="consult.message">Anything else you'd like to share</label>
+            <textarea id="f-message" name="message" data-i18n-ph="consult.messagePh" placeholder="Say hello in any language..."></textarea>
+          </div>
+
+          <div class="form__foot">
+            <button class="btn" type="submit"><span data-i18n="consult.submit">Send my hello</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <p class="form__privacy" data-i18n="consult.privacy">Your details are used only to connect you with a language partner.</p>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__bottom" style="margin-top:0;border-top:0;padding-top:0">
+        <span data-i18n="footer.rights">ALL VOICES WELCOME</span>
+        <a href="mailto:2703517782@qq.com">2703517782@qq.com</a>
+      </div>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

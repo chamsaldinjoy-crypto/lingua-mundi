@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05070c">
+  <title data-i18n="thankyou.title">HELLO RECEIVED. — LINGUA MUNDI</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="site">
+    <header class="nav" id="nav">
+      <nav class="nav__inner" aria-label="Main navigation">
+        <a class="brand" href="index.html">
+          <span class="brand__name">LINGUA<span class="brand__dot">.</span>MUNDI</span>
+          <span class="brand__sub" data-i18n="brand.sub">GLOBAL LANGUAGE EXCHANGE</span>
+        </a>
+        <div class="nav__actions">
+          <div class="lang" role="group" aria-label="Language">
+            <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
+            <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page invite">
+      <div class="wrap invite__inner">
+        <div class="invite__ring" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <p class="eyebrow" data-i18n="footer.rights">ALL VOICES WELCOME</p>
+        <h1 class="page__title" data-i18n="thankyou.title">HELLO RECEIVED.</h1>
+        <p class="lede" data-i18n="thankyou.body">Your voice is now part of this world. We will read your message and get in touch soon.</p>
+        <div style="margin-top:40px">
+          <a class="btn" href="index.html"><span data-i18n="thankyou.back">Back to the beginning</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__bottom" style="margin-top:0;border-top:0;padding-top:0">
+        <span data-i18n="footer.tagline">One world. Every voice. No borders.</span>
+        <a href="mailto:2703517782@qq.com">2703517782@qq.com</a>
+      </div>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
