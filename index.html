@@ -44,6 +44,8 @@
     <main>
       <!-- HERO -->
       <section class="hero" id="top">
+        <div class="hero__photo" aria-hidden="true"></div>
+        <div class="hero__veil" aria-hidden="true"></div>
         <canvas class="hero__canvas" id="globe" aria-hidden="true"></canvas>
         <div class="hero__grid">
           <div class="hero__content">
@@ -101,6 +103,19 @@ NOT DIVIDE US.</h2>
         </div>
       </section>
 
+      <!-- MISSION STRIP -->
+      <section class="mission" id="mission">
+        <div class="mission__photo" aria-hidden="true"></div>
+        <div class="mission__veil" aria-hidden="true"></div>
+        <div class="wrap mission__inner">
+          <p class="eyebrow" data-i18n="mission.caption">EVERY HUMAN BEING IS INVITED</p>
+          <h2 class="mission__quote" data-i18n="mission.quote">NO LANGUAGE.
+NO RACE.
+NO SKIN COLOR.</h2>
+          <p class="mission__sub" data-i18n="mission.sub">ONLY THE COURAGE TO SAY HELLO.</p>
+        </div>
+      </section>
+
       <!-- EXCHANGE -->
       <section class="section" id="exchange">
         <div class="wrap">
@@ -111,9 +126,12 @@ ONE CONVERSATION.</h2>
           </div>
           <div class="exchange__pair reveal">
             <article class="panel panel--left">
-              <p class="panel__tag" data-i18n="exchange.leftTag">FOR THE WORLD</p>
-              <h3 data-i18n="exchange.leftTitle">Learn Chinese</h3>
-              <p data-i18n="exchange.leftBody">Meet Mandarin through real people, not just apps. Discover the stories, humor and humanity behind the characters.</p>
+              <div class="panel__visual panel__visual--books" aria-hidden="true"></div>
+              <div class="panel__body">
+                <p class="panel__tag" data-i18n="exchange.leftTag">FOR THE WORLD</p>
+                <h3 data-i18n="exchange.leftTitle">Learn Chinese</h3>
+                <p data-i18n="exchange.leftBody">Meet Mandarin through real people, not just apps. Discover the stories, humor and humanity behind the characters.</p>
+              </div>
               <span class="panel__mark" aria-hidden="true">中</span>
             </article>
             <div class="exchange__axis" aria-hidden="true">
@@ -121,9 +139,12 @@ ONE CONVERSATION.</h2>
               <span data-i18n="exchange.center">NOT A TRANSACTION. A MUTUAL EXCHANGE.</span>
             </div>
             <article class="panel panel--right">
-              <p class="panel__tag" data-i18n="exchange.rightTag">FOR CHINA</p>
-              <h3 data-i18n="exchange.rightTitle">Learn the world</h3>
-              <p data-i18n="exchange.rightBody">English, Spanish, French, Arabic, Japanese — every voice on Earth. Practice with natives who are learning Chinese too.</p>
+              <div class="panel__visual panel__visual--city" aria-hidden="true"></div>
+              <div class="panel__body">
+                <p class="panel__tag" data-i18n="exchange.rightTag">FOR CHINA</p>
+                <h3 data-i18n="exchange.rightTitle">Learn the world</h3>
+                <p data-i18n="exchange.rightBody">English, Spanish, French, Arabic, Japanese — every voice on Earth. Practice with natives who are learning Chinese too.</p>
+              </div>
               <span class="panel__mark" aria-hidden="true">世</span>
             </article>
           </div>
@@ -158,6 +179,8 @@ TO A CONVERSATION.</h2>
 
       <!-- INVITE -->
       <section class="section invite" id="invite">
+        <div class="invite__photo" aria-hidden="true"></div>
+        <div class="invite__veil" aria-hidden="true"></div>
         <div class="wrap invite__inner reveal">
           <div class="invite__ring" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
           <p class="eyebrow" data-i18n="invite.kicker">04 / THE INVITATION</p>
@@ -202,6 +225,7 @@ ANY LANGUAGE WELCOME.</h2>
         <div class="footer__bottom">
           <span data-i18n="footer.rights">ALL VOICES WELCOME</span>
           <span>© <span id="year">2026</span> LINGUA MUNDI</span>
+          <span data-i18n="footer.credit">IMAGERY: UNSPLASH</span>
           <a href="mailto:2703517782@qq.com">2703517782@qq.com</a>
         </div>
       </div>

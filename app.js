@@ -1,7 +1,7 @@
 /* LINGUA MUNDI — interactions. No framework, no build step. */
 document.documentElement.classList.add('js');
 
-const DEFAULT_CONTENT ={
+const DEFAULT_CONTENT = {
   "meta.title": {
     "en": "LINGUA MUNDI — One World. Every Voice. No Borders.",
     "zh": "LINGUA MUNDI — 同一个世界，每一种声音，无关边界。"
@@ -13,6 +13,22 @@ const DEFAULT_CONTENT ={
   "brand.sub": {
     "en": "GLOBAL LANGUAGE EXCHANGE",
     "zh": "世界语言交换计划"
+  },
+  "mission.quote": {
+    "en": "NO LANGUAGE.\nNO RACE.\nNO SKIN COLOR.",
+    "zh": "不分语言。\n不分种族。\n不分肤色。"
+  },
+  "mission.sub": {
+    "en": "ONLY THE COURAGE TO SAY HELLO.",
+    "zh": "只需要开口说一声你好。"
+  },
+  "mission.caption": {
+    "en": "EVERY HUMAN BEING IS INVITED",
+    "zh": "诚邀世界上的每一个人"
+  },
+  "footer.credit": {
+    "en": "IMAGERY: UNSPLASH",
+    "zh": "图片来源：UNSPLASH"
   },
   "nav.manifesto": {
     "en": "Manifesto",
@@ -327,7 +343,7 @@ const DEFAULT_CONTENT ={
     "en": "Back to the beginning",
     "zh": "回到最初的地方"
   }
-};
+}
 
 const state = {
   lang: localStorage.getItem('lm-lang') === 'zh' ? 'zh' : 'en',
